@@ -1,4 +1,3 @@
-¡Excelente\! Aquí tienes el mismo contenido de README, pero ya formateado en Markdown para que lo copies y pegues directamente en tu archivo `README.md`.
 
 -----
 
